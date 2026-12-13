@@ -37,28 +37,71 @@ header {
     height: auto;
 }
 
-/* Navigation */
+/* Aligner le logo, le menu et les options */
+body > header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+    padding: 20px;
+
+    background-color: #F3DEDC;
+    border-bottom: 3px solid #B89550;
+}
+
+/* Logo du site */
+.logo img {
+    width: 120px;
+    height: auto;
+    display: block;
+}
+
+/* Menu de navigation */
 nav ul {
     display: flex;
+    align-items: center;
+    justify-content: center;
     flex-wrap: wrap;
-    gap: 25px;
+
+    gap: 15px;
 
     list-style: none;
+    margin: 0;
     padding: 0;
 }
 
-/* Liens du menu */
+/* Boutons du menu */
 nav a {
-    color: #704A83;
-    text-decoration: none;
+    display: block;
 
+    padding: 12px 18px;
+
+    background-color: #F0E5F3;
+    color: #704A83;
+
+    border: 2px solid #B89550;
+    border-radius: 10px;
+
+    text-decoration: none;
     font-weight: bold;
+
+    text-align: center;
+
+    transition: background-color 0.3s, color 0.3s;
 }
 
-/* Effet au passage de la souris */
+/* Effet lorsque la souris passe sur un bouton */
 nav a:hover {
-    color: #963F45;
-    text-decoration: underline;
+    background-color: #963F45;
+    color: white;
+}
+
+/* Boutons des options */
+.options {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
 }
 
 /* ================================= */
