@@ -344,3 +344,34 @@ footer {
     color: #704A83;
 }
 
+/* ================================= */
+/* Histoire et map                       */
+/* ================================= */
+
+.exploration-card img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+/* Rectangle d'un point d'exploration */
+.exploration-card {
+    background-color: #FFFDF8;
+
+    border: 3px solid #B89550;
+    border-radius: 12px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 4px 10px rgba(70, 40, 60, 0.12);
+}
+
+.exploration-grid {
+    display: grid;
+
+    gap: 20px;
+
+    margin: 30px 20px;
+}
