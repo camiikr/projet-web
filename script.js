@@ -14,10 +14,15 @@ if (acceptCookies && cookieBanner) {
 
 }
 
-// Ferme la fenêtre lors du clic sur Refuser
-rejectCookies.addEventListener("click", () => {
-    cookieBanner.style.display = "none";
-});
+// Vérifie que le bouton de refus existe sur cette page
+if (rejectCookies && cookieBanner) {
+
+    // Ferme la fenêtre lorsque le visiteur refuse les cookies
+    rejectCookies.addEventListener("click", () => {
+        cookieBanner.style.display = "none";
+    });
+
+}
 
 // Ferme la fenêtre lors du clic sur la croix
 closeCookies.addEventListener("click", () => {
