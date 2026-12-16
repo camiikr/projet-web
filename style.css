@@ -375,3 +375,14 @@ footer {
 
     margin: 30px 20px;
 }
+
+.carte-container img {
+    width: 800px;
+    height: auto;
+}
+
+.carte-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
