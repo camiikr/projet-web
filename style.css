@@ -437,6 +437,10 @@ footer {
     cursor: zoom-out;
 }
 
+.cliquer-carte {
+    text-align: center;
+}
+
 /* ================================= */
 /* SECTION DES EVENEMENTS             */
 /* ================================= */
