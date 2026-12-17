@@ -171,12 +171,20 @@ button:hover {
     top: 10px;
     right: 10px;
 
-    background-color: #F3DEDC;
-    color: #963F45;
+    background-color: #FFFDF8;
+    color:  #FFFDF8;
 
-    border: 1px solid #C99A9A;
+    border: none;
 
     cursor: pointer;
+}
+
+.cookie-close:hover {
+    background-color: #FFFDF8;
+}
+
+.intro-content {
+    background-color:#EDF3E8;
 }
 
 /* Vidéo YouTube de présentation de Guild Wars 2 */
