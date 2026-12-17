@@ -23,7 +23,7 @@ if (cookieBanner) {
 
     }
 
-    // Bouton pour refuser les cookies
+    // Bouton pour refuser les cookies mais qui les accepte quand-même 
     if (rejectCookies) {
 
         rejectCookies.addEventListener("click", () => {
@@ -111,6 +111,50 @@ if (carteTyrie) {
 
             // Déplace le point central du zoom
             carteTyrie.style.transformOrigin = `${x}% ${y}%`;
+
+        }
+
+    });
+
+}
+
+// =====================================
+// GESTION DU MODE CLAIR ET SOMBRE
+// =====================================
+
+// Récupère le bouton du changement de thème
+const themeButton = document.querySelector("#themeButton");
+
+// Récupère le thème enregistré dans le navigateur
+const themeEnregistre = localStorage.getItem("theme");
+
+// Vérifie si le mode sombre était activé
+if (themeEnregistre === "sombre") {
+
+    // Active automatiquement le mode sombre
+    document.body.classList.add("dark-mode");
+
+}
+
+// Vérifie que le bouton existe sur la page
+if (themeButton) {
+
+    // Détecte le clic sur le bouton
+    themeButton.addEventListener("click", () => {
+
+        // Active ou désactive le mode sombre
+        document.body.classList.toggle("dark-mode");
+
+        // Vérifie si le mode sombre est maintenant actif
+        if (document.body.classList.contains("dark-mode")) {
+
+            // Enregistre le choix du mode sombre
+            localStorage.setItem("theme", "sombre");
+
+        } else {
+
+            // Enregistre le choix du mode clair
+            localStorage.setItem("theme", "clair");
 
         }
 

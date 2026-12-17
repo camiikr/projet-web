@@ -429,3 +429,247 @@ footer {
     cursor: zoom-out;
 }
 
+/* ================================= */
+/* SECTION DES EVENEMENTS             */
+/* ================================= */
+
+/* Grille contenant les festivals */
+.evenement-grid {
+    display: grid;
+
+    gap: 20px;
+
+    margin: 30px 20px;
+}
+
+/* Rectangle de chaque festival */
+.evenement-card {
+    background-color: #FFFDF8;
+
+    /* Bordure dorée */
+    border: 3px solid #B89550;
+    border-radius: 12px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    /* Ombre légère */
+    box-shadow: 0 4px 10px rgba(70, 40, 60, 0.12);
+
+    /* Animation */
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+
+/* Nom des festivals */
+.evenement-card h3 {
+    color: #704A83;
+
+    font-size: 20px;
+
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+/* Description des festivals */
+.evenement-card p {
+    color: #39343B;
+
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+/* ================================= */
+/* MODE SOMBRE DU SITE                */
+/* ================================= */
+
+/* Fond général */
+body.dark-mode {
+    background-color: #211B2B;
+    color: #EDE7F0;
+}
+
+/* Titres */
+body.dark-mode h1,
+body.dark-mode h2 {
+    color: #E6A0A5;
+}
+
+/* En-tête */
+body.dark-mode > header {
+    background-color: #30253D;
+    border-bottom-color: #C9A65B;
+}
+
+/* Boutons du menu */
+body.dark-mode nav a {
+    background-color: #443451;
+    color: #F0DFF5;
+    border-color: #C9A65B;
+}
+
+/* Survol des boutons du menu */
+body.dark-mode nav a:hover {
+    background-color: #803E50;
+    color: white;
+}
+
+/* Bouton de la page active */
+body.dark-mode nav a.active {
+    background-color: #704A83;
+    color: white;
+    border-color: #D6B76B;
+}
+
+/* Boutons généraux */
+body.dark-mode button {
+    background-color: #344D40;
+    color: #E8F3E7;
+    border-color: #8EAB8B;
+}
+
+/* Survol des boutons */
+body.dark-mode button:hover {
+    background-color: #456B52;
+}
+
+/* ================================= */
+/* FENETRE DES COOKIES                */
+/* ================================= */
+
+body.dark-mode .cookie-banner {
+    background-color: #30253D;
+    border-color: #C9A65B;
+}
+
+/* Texte des cookies */
+body.dark-mode .cookie-banner p {
+    color: #EDE7F0;
+}
+
+/* Croix de fermeture */
+body.dark-mode .cookie-close {
+    background-color: #30253D;
+    color: #9A8BA5;
+}
+
+/* ================================= */
+/* RACES JOUABLES                     */
+/* ================================= */
+
+/* Grands rectangles des races */
+body.dark-mode .race-group {
+    background-color: #30253D;
+    border-color: #C9A65B;
+}
+
+/* Cases des races */
+body.dark-mode .race-card {
+    border-color: #665477;
+}
+
+/* Case contenant le nom */
+body.dark-mode .race-card:nth-child(2) {
+    background-color: #443451;
+}
+
+/* Case contenant la description */
+body.dark-mode .race-card:nth-child(3) {
+    background-color: #304438;
+}
+
+/* Nom des races */
+body.dark-mode .race-card h3 {
+    color: #E2C4F0;
+}
+
+/* Description des races */
+body.dark-mode .race-card p {
+    color: #EDE7F0;
+}
+
+/* ================================= */
+/* PROFESSIONS                        */
+/* ================================= */
+
+/* Rectangles des professions */
+body.dark-mode .profession-grid article {
+    background-color: #30253D;
+    border-color: #C9A65B;
+}
+
+/* Noms des professions */
+body.dark-mode .profession-grid h3 {
+    color: #E2C4F0;
+}
+
+/* ================================= */
+/* EXPLORATION DE LA TYRIE            */
+/* ================================= */
+
+/* Rectangles des points d'exploration */
+body.dark-mode .exploration-card {
+    background-color: #30253D;
+    border-color: #C9A65B;
+}
+
+/* Titres des points d'exploration */
+body.dark-mode .exploration-card h3 {
+    color: #E2C4F0;
+}
+
+/* Descriptions */
+body.dark-mode .exploration-card p {
+    color: #EDE7F0;
+}
+
+/* Bordure de la carte */
+body.dark-mode .carte-container img {
+    border-color: #C9A65B;
+}
+
+/* ================================= */
+/* EVENEMENTS ET FESTIVALS            */
+/* ================================= */
+
+/* Rectangles des festivals */
+body.dark-mode .evenement-card {
+    background-color: #30253D;
+    border-color: #C9A65B;
+}
+
+/* Titres des festivals */
+body.dark-mode .evenement-card h3 {
+    color: #E2C4F0;
+}
+
+/* Descriptions des festivals */
+body.dark-mode .evenement-card p {
+    color: #EDE7F0;
+}
+
+/* ================================= */
+/* CONSEILS                           */
+/* ================================= */
+
+body.dark-mode .conseils {
+    background-color: #304438;
+    border-color: #8EAB8B;
+}
+
+/* ================================= */
+/* PIED DE PAGE                       */
+/* ================================= */
+
+body.dark-mode footer {
+    background-color: #30253D;
+    border-top-color: #C9A65B;
+    color: #EDE7F0;
+}
+
+p, h1, h2 {
+    padding: 10px;
+}
+
