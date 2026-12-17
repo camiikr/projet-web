@@ -405,10 +405,27 @@ footer {
 .carte-container img {
     width: 800px;
     height: auto;
+
+    /* Animation du zoom */
+    transition: transform 0.3s ease;
+
+    /* Position initiale du zoom */
+    transform-origin: center center;
+
+    cursor: zoom-in;
 }
 
 .carte-container {
     display: flex;
     justify-content: center;
     align-items: center;
+
+    overflow: hidden;
 }
+
+/* Zoom de la carte lorsqu'on clique dessus */
+.carte-container img.zoom {
+    transform: scale(2);
+    cursor: zoom-out;
+}
+

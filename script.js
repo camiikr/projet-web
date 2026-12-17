@@ -1,30 +1,119 @@
-// Le script de tout le site, chargé par chaque page avec defer.
+// =====================================
+// GESTION DE LA FENETRE DES COOKIES
+// =====================================
+
+// Récupération des éléments HTML
 const cookieBanner = document.querySelector("#cookieBanner");
 const acceptCookies = document.querySelector("#acceptCookies");
 const rejectCookies = document.querySelector("#rejectCookies");
 const closeCookies = document.querySelector("#closeCookies");
 
-// Vérifie que le bouton des cookies existe sur cette page
-if (acceptCookies && cookieBanner) {
+// Vérifie que la fenêtre des cookies existe
+if (cookieBanner) {
 
-    // Ferme la fenêtre lorsque le visiteur accepte les cookies
-    acceptCookies.addEventListener("click", () => {
-        cookieBanner.style.display = "none";
-    });
+    // Bouton pour accepter les cookies
+    if (acceptCookies) {
+
+        acceptCookies.addEventListener("click", () => {
+
+            // Ferme la fenêtre
+            cookieBanner.style.display = "none";
+
+        });
+
+    }
+
+    // Bouton pour refuser les cookies
+    if (rejectCookies) {
+
+        rejectCookies.addEventListener("click", () => {
+
+            // Ferme la fenêtre
+            cookieBanner.style.display = "none";
+
+        });
+
+    }
+
+    // Bouton pour fermer avec la croix
+    if (closeCookies) {
+
+        closeCookies.addEventListener("click", () => {
+
+            // Ferme la fenêtre
+            cookieBanner.style.display = "none";
+
+        });
+
+    }
 
 }
 
-// Vérifie que le bouton de refus existe sur cette page
-if (rejectCookies && cookieBanner) {
 
-    // Ferme la fenêtre lorsque le visiteur refuse les cookies
-    rejectCookies.addEventListener("click", () => {
-        cookieBanner.style.display = "none";
+// =====================================
+// ZOOM INTERACTIF DE LA CARTE DE TYRIE
+// =====================================
+
+// Récupère l'image de la carte
+const carteTyrie = document.getElementById("carteTyrie");
+
+// Vérifie que la carte existe sur la page
+if (carteTyrie) {
+
+    // Indique si le zoom est activé
+    let zoomActif = false;
+
+    // Active ou désactive le zoom avec le clic gauche
+    carteTyrie.addEventListener("click", function () {
+
+        // Change l'état du zoom
+        zoomActif = !zoomActif;
+
+        // Si le zoom est activé
+        if (zoomActif) {
+
+            // Ajoute la classe zoom
+            carteTyrie.classList.add("zoom");
+
+            // Centre le zoom
+            carteTyrie.style.transformOrigin = "center center";
+
+        } else {
+
+            // Retire la classe zoom
+            carteTyrie.classList.remove("zoom");
+
+            // Replace l'image au centre
+            carteTyrie.style.transformOrigin = "center center";
+
+        }
+
+    });
+
+    // Déplacement de la zone observée avec la souris
+    carteTyrie.parentElement.addEventListener("mousemove", function (event) {
+
+        // Vérifie si le zoom est actif
+        if (zoomActif) {
+
+            // Récupère les dimensions du conteneur
+            const rectangle = carteTyrie.parentElement.getBoundingClientRect();
+
+            // Calcule la position horizontale
+            const positionX = (event.clientX - rectangle.left) / rectangle.width * 100;
+
+            // Calcule la position verticale
+            const positionY = (event.clientY - rectangle.top) / rectangle.height * 100;
+
+            // Limite les valeurs entre 0 et 100
+            const x = Math.max(0, Math.min(100, positionX));
+            const y = Math.max(0, Math.min(100, positionY));
+
+            // Déplace le point central du zoom
+            carteTyrie.style.transformOrigin = `${x}% ${y}%`;
+
+        }
+
     });
 
 }
-
-// Ferme la fenêtre lors du clic sur la croix
-closeCookies.addEventListener("click", () => {
-    cookieBanner.style.display = "none";
-});
