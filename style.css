@@ -31,11 +31,6 @@ header {
     border-bottom: 3px solid #B89550;
 }
 
-/* Logo du site */
-.logo img {
-    width: 120px;
-    height: auto;
-}
 
 /* Aligner le logo, le menu et les options */
 body > header {
