@@ -178,9 +178,6 @@ button:hover {
     background-color: #FFFDF8;
 }
 
-.intro-content {
-    background-color:#EDF3E8;
-}
 
 /* Vidéo YouTube de présentation de Guild Wars 2 */
 .video-gw2 {
@@ -541,6 +538,7 @@ body.dark-mode button {
 body.dark-mode button:hover {
     background-color: #456B52;
 }
+
 
 /* ================================= */
 /* FENETRE DES COOKIES                */
