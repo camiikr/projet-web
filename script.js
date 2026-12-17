@@ -161,3 +161,42 @@ if (themeButton) {
     });
 
 }
+
+// =====================================
+// CHANGEMENT DE LANGUE FR / EN
+// =====================================
+
+// Récupère le bouton de changement de langue
+const languageButton = document.querySelector("#languageButton");
+
+// Vérifie que le bouton existe sur la page
+if (languageButton) {
+
+    // Détecte le clic sur le bouton
+    languageButton.addEventListener("click", () => {
+
+        // Récupère le nom du fichier HTML actuellement ouvert
+        const pageActuelle = window.location.pathname.split("/").pop();
+
+        // Associe chaque page française à sa version anglaise
+        const pages = {
+            "index.html": "index-en.html",
+            "histoire_et_map.html": "histoire_et_map-en.html",
+            "evenements.html": "evenements-en.html",
+
+            "index-en.html": "index.html",
+            "histoire_et_map-en.html": "histoire_et_map.html",
+            "evenements-en.html": "evenements.html"
+        };
+
+        // Vérifie si la page actuelle possède une traduction
+        if (pages[pageActuelle]) {
+
+            // Redirige vers la version dans l'autre langue
+            window.location.href = pages[pageActuelle];
+
+        }
+
+    });
+
+}
